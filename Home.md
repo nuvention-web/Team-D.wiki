@@ -2,7 +2,7 @@
 
 Our mission is to help publishers/video content creators make sense of live video analytics by aggregating and giving insights into audience engagement. Armed with that information, we hope they can predict successful opportunities for relevant livestreaming.
 
- Technical Style Guide
+## Technical Style Guide [https://github.com/nuvention-web/Team-D/wiki/Technical-Style-Guide]
 
 The technical style guide covers the coding convention that our team uses in developing our software. It covers coding conventions, team norms around github behavior, testing and release procedures, and external technical resources useful for people contributing to the project.
 
