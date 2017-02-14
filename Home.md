@@ -1,8 +1,8 @@
-# Untitled (Team Project Name)
+# Videolytics [Name Pending] (Team D)
 
-Lorem ipsum dolor sit amet, esse offendit qui te. Ut paulo munere mei, erant consul omnesque est ex. Possit intellegat mea cu, ignota menandri mei te, usu ad ridens labores dolores. Mel nibh vide velit an, has et ipsum soluta suscipit. Doming electram definiebas no pri, vis cu homero offendit elaboraret. Quodsi verterem eloquentiam ea ius, possim consequat dissentiunt et est, vel ne purto similique.
+Our mission is to help publishers/video content creators make sense of live video analytics by aggregating and giving insights into audience engagement. Armed with that information, we hope they can predict successful opportunities for relevant livestreaming.
 
-## Project Setup
+## Technical Style Guide
 
 Lorem ipsum dolor sit amet, esse offendit qui te. Ut paulo munere mei, erant consul omnesque est ex. Possit intellegat mea cu, ignota menandri mei te, usu ad ridens labores dolores. Mel nibh vide velit an, has et ipsum soluta suscipit. Doming electram definiebas no pri, vis cu homero offendit elaboraret. Quodsi verterem eloquentiam ea ius, possim consequat dissentiunt et est, vel ne purto similique.
 
