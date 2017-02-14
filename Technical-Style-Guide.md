@@ -14,7 +14,7 @@ Expectation of code that is checked into master:
 - Commit messages
 
 # Test Framework and Release Procedures
-Speaking of testing, are there tools that we will be using (e.g. PHPunit, Jasmine, CURL).  Any proposed Testing Framework and Release Procedures.
+Tools that we will be using (e.g. PHPunit, Jasmine, CURL)... Proposed Testing Framework and Release Procedures.
 
 # Link to additional technical resources
 ...coming soon...
