@@ -1,4 +1,4 @@
-# Videolytics [Name Pending] (Team D)
+# Team D - Video Analytics
 
 Our mission is to help publishers/video content creators make sense of live video analytics by aggregating and giving insights into audience engagement. Armed with that information, we hope they can predict successful opportunities for relevant livestreaming.
 
