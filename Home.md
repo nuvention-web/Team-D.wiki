@@ -4,28 +4,16 @@ Our mission is to help publishers/video content creators make sense of live vide
 
 ## Technical Style Guide
 
-This page describes the coding conventions that we will use to build our software.
+The technical style guide covers the coding convention that our team uses in developing our software. It covers coding conventions, team norms around github behavior, testing and release procedures, and external technical resources useful for people contributing to the project.
 
-```
-git clone https://github.com/nuvention-web/Team-D.git
-```
+## Architecture
 
-```
-other codes
-```
+The Architecture Section of the wiki provides and overview of the construction of the system.
 
+## Filing Issues
 
-## Usage
+This section describes how github issues are used in this project, and procedures for filing issues: Requests for new stories, enhancements or to report bugs in the system. It also describes the workflow the team uses to handle new requests.
 
-Lorem ipsum dolor sit amet, esse offendit qui te. Ut paulo munere mei, erant consul omnesque est ex. Possit intellegat mea cu, ignota menandri mei te, usu ad ridens labores dolores. Mel nibh vide velit an, has et ipsum soluta suscipit. Doming electram definiebas no pri, vis cu homero offendit elaboraret. Quodsi verterem eloquentiam ea ius, possim consequat dissentiunt et est, vel ne purto similique.
-
-Primis salutandi an mel, est no quidam adversarium, at vix nullam recusabo. Id eruditi luptatum consectetuer sit. Ne modus reformidans voluptatibus per, labore viderer admodum ad mel. Soleat gubergren vim eu. Ut nec laoreet pericula, ex noster persius quaeque sed. Et pri odio minim eleifend, vivendo pericula mnesarchum sea at. Mundi nonumy fastidii qui ei, at falli labore postulant quo, ne pro feugait consequat.
-
-## Other Issues
-
-Lorem ipsum dolor sit amet, esse offendit qui te. Ut paulo munere mei, erant consul omnesque est ex. Possit intellegat mea cu, ignota menandri mei te, usu ad ridens labores dolores. Mel nibh vide velit an, has et ipsum soluta suscipit. Doming electram definiebas no pri, vis cu homero offendit elaboraret. Quodsi verterem eloquentiam ea ius, possim consequat dissentiunt et est, vel ne purto similique.
-
-Primis salutandi an mel, est no quidam adversarium, at vix nullam recusabo. Id eruditi luptatum consectetuer sit. Ne modus reformidans voluptatibus per, labore viderer admodum ad mel. Soleat gubergren vim eu. Ut nec laoreet pericula, ex noster persius quaeque sed. Et pri odio minim eleifend, vivendo pericula mnesarchum sea at. Mundi nonumy fastidii qui ei, at falli labore postulant quo, ne pro feugait consequat.
 
 ## Team Members
 
