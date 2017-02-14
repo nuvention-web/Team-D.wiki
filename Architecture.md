@@ -1,7 +1,13 @@
 # Development Environment Assumptions
 ## Diagram of Overall Architecture
 
-![](https://docs.google.com/presentation/d/1e6kc-LZzMyKRrP6RzTj5R3lNqy9_pWIwpEzddJGIfpg/edit?usp=sharing)
+![](https://github.com/nuvention-web/Team-D/blob/master/docs/images/architecture_diagram.png)
+
+1. User visits the web analytics tool and types in the video that needs analysis.
+2. User signs in the service and select a video, and push “Analyze” button. 
+3. The application communicates with video platforms to get data and displays it
+4. The application stores the fetched data into Firebase.
+
 
 ## Description of Client / User Interface Environment
 For a mobile application, describe the environment needed, e.g. a web browser supporting html 5; or that you are building a native objective C app for the iPhone; or in the web case which browsers frameworks like jQuery or AngularJS are being targeted
