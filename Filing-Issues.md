@@ -1,0 +1,1 @@
+add more stuff here (see https://github.com/toddwseattle/Cloaked-Hipster/wiki/Filing-Issues )
